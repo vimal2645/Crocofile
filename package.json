@@ -4,12 +4,14 @@
   "description": "",
   "main": "script.js",
   "scripts": {
-    "build:vendor": "esbuild js/vendor/reamkit-entry.js --bundle --minify --format=iife --outfile=vendor/reamkit.bundle.js && esbuild js/vendor/excelintopdf-entry.js --bundle --minify --format=iife --outfile=vendor/excelintopdf.bundle.js && esbuild js/vendor/html-to-pdf-entry.js --bundle --minify --format=iife --outfile=vendor/html-to-pdf-document.bundle.js"
+    "build:vendor": "esbuild js/vendor/reamkit-entry.js --bundle --minify --format=iife --outfile=vendor/reamkit.bundle.js && esbuild js/vendor/excelintopdf-entry.js --bundle --minify --format=iife --outfile=vendor/excelintopdf.bundle.js && esbuild js/vendor/html-to-pdf-entry.js --bundle --minify --format=iife --outfile=vendor/html-to-pdf-document.bundle.js && esbuild js/vendor/docx-entry.js --bundle --minify --format=iife --outfile=vendor/docx.bundle.js",
+    "build:extension": "node extension/build-extension.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "docx": "^9.16.1",
     "excelintopdf": "^0.1.1",
     "fast-xml-parser": "^5.11.2",
     "fflate": "^0.8.3",

@@ -1,0 +1,68 @@
+{
+  "manifest_version": 3,
+  "name": "CrocoFile – Free PDF & Image Tools",
+  "short_name": "CrocoFile",
+  "version": "1.0.0",
+  "description": "100% private, client-side PDF and image conversion tools. Compress, merge, split, rotate, convert PDF to Word, Word to PDF, Image to PDF and more — all in your browser. No uploads. No servers.",
+  "permissions": [
+    "storage",
+    "sidePanel",
+    "contextMenus"
+  ],
+  "host_permissions": [],
+  "action": {
+    "default_popup": "extension/popup.html",
+    "default_title": "CrocoFile PDF Tools",
+    "default_icon": {
+      "16": "extension/icons/icon16.png",
+      "48": "extension/icons/icon48.png",
+      "128": "extension/icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "extension/icons/icon16.png",
+    "48": "extension/icons/icon48.png",
+    "128": "extension/icons/icon128.png"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "extension/background.js",
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "vendor/*",
+        "js/*",
+        "css/*",
+        "*.html",
+        "*.css",
+        "*.js",
+        "*.svg",
+        "*.ico",
+        "*.png",
+        "*.json",
+        "pdf-to-word/*",
+        "pdf-merge/*",
+        "pdf-split/*",
+        "pdf-compress/*",
+        "pdf-rotate/*",
+        "pdf-extract/*",
+        "pdf-organize/*",
+        "pdf-to-image/*",
+        "image-to-pdf/*",
+        "image-compress/*",
+        "word-to-pdf/*",
+        "excel-to-pdf/*",
+        "html-to-pdf/*",
+        "spreadsheet-to-pdf/*"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

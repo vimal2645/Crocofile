@@ -8,6 +8,7 @@ const icon = {
   organize: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/>',
   toPdf: '<rect x="3" y="4" width="9" height="9" rx="2"/><path d="M15 8h3a3 3 0 0 1 3 3v9H11v-4"/>',
   toImage: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><circle cx="10" cy="13" r="1.3"/><path d="m18 18-3-3-6 3"/>',
+  toWord: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13l1.5 4 1.5-3 1.5 3 1.5-4"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>',
   moon: '<path d="M20.8 13.1A8.5 8.5 0 0 1 10.9 3.2 8.5 8.5 0 1 0 20.8 13.1Z"/>',
@@ -16,6 +17,7 @@ const icon = {
 
 // Keep these links aligned with the real HTML files in this project.
 const TOOLS = [
+  { title: 'PDF to Word', description: 'Convert PDF to an editable Word (.docx) document.', href: '/pdf-to-word/', category: 'Convert', icon: 'toWord', tone: '#a78bfa', tag: 'New' },
   { title: 'Image Compress', description: 'Shrink JPG, PNG or WebP to an exact size in KB.', href: '/image-compress/', category: 'Image', icon: 'image', tone: '#ffb454', tag: 'Popular' },
   { title: 'Word to PDF', description: 'Convert DOCX or DOC to PDF in your browser.', href: '/word-to-pdf/', category: 'Convert', icon: 'toPdf', tone: '#38bdf8' },
   { title: 'Excel to PDF', description: 'Convert XLSX or XLS to PDF with page-break control.', href: '/excel-to-pdf/', category: 'Convert', icon: 'toPdf', tone: '#22c55e' },
