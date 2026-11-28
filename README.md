@@ -24,9 +24,18 @@ CrocoFile provides a comprehensive suite of file management tools built directly
 * **Image Compress:** Reduce the file size of images without losing quality.
 
 ### 📊 Document Conversion
+* **PDF to Word:** Convert `.pdf` files to editable `.docx` documents.
 * **Word to PDF:** Convert `.doc` and `.docx` files to PDF.
 * **Excel / Spreadsheet to PDF:** Convert `.xls`, `.xlsx`, and `.csv` files to PDF.
 * **HTML to PDF:** Convert HTML files and code into beautifully formatted PDFs.
+
+## 🧩 Browser Extension (Chrome / Edge / Brave)
+
+You can also use CrocoFile directly from your browser toolbar, Side Panel, or right-click menu!
+1. Download `crocofile-extension.zip` from the [Latest GitHub Release](https://github.com/vimal2645/Crocofile/releases/latest) and unzip it.
+2. Open `chrome://extensions` (or `edge://extensions`).
+3. Enable **Developer mode** (top-right).
+4. Click **Load unpacked** and select the unzipped folder.
 
 ## 🔒 Privacy by Design
 
